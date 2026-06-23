@@ -518,7 +518,7 @@ def plot_acf_pacf(acf_vals, pacf_vals, n, max_lag, title_prefix=""):
 
 def render_axis3():
     st.title("🔬 Axis 3 — Time Domain Modeling & Identification")
-    st.caption("B&D §3.2, §5.1, §5.2, §5.5 | STAT720 §5, §6")
+    st.caption("B&D §3.2, §5.1, §5.2, §5.5")
 
     # ── Guard ──────────────────────────────────────────────
     if "axis1" not in st.session_state or not st.session_state.get("tab_status", {}).get("tab2_complete"):

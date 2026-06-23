@@ -111,7 +111,7 @@ def difference(x: np.ndarray, d: int = 1, D: int = 0, s: int = 12) -> np.ndarray
 
 def sample_autocovariance(x: np.ndarray, h: int) -> float:
     """
-    Sample autocovariance at lag h (B&D §1.4, STAT720 §2.6).
+    Sample autocovariance at lag h (B&D §1.4).
     gamma_hat(h) = (1/n) * sum_{t=1}^{n-h} (x_t - x_bar)(x_{t+h} - x_bar)
     Uses the biased estimator (divides by n, not n-h) for positive semidefiniteness.
     """
@@ -361,7 +361,7 @@ def plot_adf_verdict(adf_result: dict):
 
 def render_axis1():
     st.title("🗂️ Axis 1 — Data Pre-processing & Stationarity")
-    st.caption("B&D §1.5, §9.1, §9.4 | STAT720 §2.1, §7.1")
+    st.caption("B&D §1.5, §9.1, §9.4")
 
     # ── Session state init ──────────────────────────────────
     if "axis1" not in st.session_state:

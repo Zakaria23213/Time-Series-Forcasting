@@ -521,7 +521,7 @@ def plot_fan_chart(
 
 def render_axis5():
     st.title("🔮 Axis 5 — Forecasting & Uncertainty Quantification")
-    st.caption("B&D §3.3, §5.4, §6.1 | STAT720 §7")
+    st.caption("B&D §3.3, §5.4, §6.1")
 
     # ── Guards ─────────────────────────────────────────────
     if "axis4" not in st.session_state:

@@ -175,7 +175,7 @@ def main():
                 📈 Time Series Analysis — Box-Jenkins Pipeline
             </h1>
             <p style='color:#cce5ff; margin:6px 0 0 0; font-size:0.95rem'>
-                Brockwell &amp; Davis · STAT720 · ENSM 2026
+                Brockwell &amp; Davis · NHSM 2026
             </p>
         </div>
         """,

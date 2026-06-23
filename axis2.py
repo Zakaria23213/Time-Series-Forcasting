@@ -411,7 +411,7 @@ def cycles_to_dataframe(cycles: list[dict]) -> pd.DataFrame:
 
 def render_axis2():
     st.title("📊 Axis 2 — Spectral Analysis & Frequency Domain Exploration")
-    st.caption("B&D §4.1, §4.2, §4.3, §4.4 | STAT720 §4")
+    st.caption("B&D §4.1, §4.2, §4.3, §4.4 ")
 
     # ── Guard: Axis 1 must be complete ─────────────────────
     if "axis1" not in st.session_state or not st.session_state.get("tab_status", {}).get("tab2_complete"):

@@ -584,7 +584,7 @@ def build_verdict(lb: dict, jb: dict, cp: dict) -> tuple[str, bool]:
 
 def render_axis4():
     st.title("🔍 Axis 4 — Model Validation & Residual Diagnostics")
-    st.caption("B&D §1.6, §5.3, §9.4, §10.2.2 | STAT720 §6")
+    st.caption("B&D §1.6, §5.3, §9.4, §10.2.2")
 
     # ── Guard ──────────────────────────────────────────────
     if "axis3" not in st.session_state or not st.session_state.get("tab_status", {}).get("tab4_complete"):
